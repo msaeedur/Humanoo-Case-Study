@@ -12,6 +12,8 @@ Hybrid recommender that flags when real-world watch-time behaviour drifts away f
 ## Quick start (uv)
 For uv installation refer to this https://docs.astral.sh/uv/getting-started/installation/
 ```bash
+uv venv
+source .venv/bin/activate
 uv sync                 # installs cornac, faker, pandas, numpy, scikit-learn
 uv run python data.py   # generate toy data
 uv run python train.py  # train MF model
